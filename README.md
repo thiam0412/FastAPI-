@@ -1,1 +1,4 @@
-# cour git/github
+# cour git/github 
+
+# apprendre à utiliser git  
+
